@@ -3,7 +3,6 @@ from pydub import AudioSegment
 import tkinter as tk
 from tkinter import filedialog, messagebox
 
-# --- GUI SETUP ---
 root = tk.Tk()
 root.title("FiveM Sound Volume Tool")
 root.geometry("460x260")
@@ -53,7 +52,6 @@ def process_folder():
 
     messagebox.showinfo("Done", f"Processed {processed} files!\nSaved in:\n{output_folder}")
 
-# --- UI ELEMENTS ---
 tk.Label(root, text="FiveM Sound Volume Adjuster", font=("Segoe UI", 13, "bold")).pack(pady=8)
 
 tk.Label(root, text="Select folder containing exported .wav files:").pack()
@@ -67,3 +65,4 @@ tk.Label(root, text="(Use negative to lower, positive to raise)", font=("Segoe U
 tk.Button(root, text="Process Folder", command=process_folder, bg="#4CAF50", fg="white", width=20).pack(pady=15)
 
 root.mainloop()
+
